@@ -1,0 +1,72 @@
+STUDENT GRADE CALCULATOR - TEST CASES
+=======================================
+
+Test Case 1: Grade A (Excellent)
+---------------------------------
+Input: Name = Priya, Marks = 95
+Expected Output: Grade = A, Message = "Excellent! Outstanding performance!"
+Status: PASS
+
+Test Case 2: Grade B (Very Good) - Sample Output Match
+---------------------------------------------------------
+Input: Name = Priya, Marks = 85
+Expected Output:
+    RESULT FOR PRIYA:
+    Marks: 85/100
+    Grade: B
+    Message: Very Good! Keep it up!
+Status: PASS
+
+Test Case 3: Grade C (Good)
+-----------------------------
+Input: Name = Rahul, Marks = 75
+Expected Output: Grade = C, Message = "Good effort! Thoda aur mehnat karein."
+Status: PASS
+
+Test Case 4: Grade D (Needs Improvement)
+-------------------------------------------
+Input: Name = Aman, Marks = 65
+Expected Output: Grade = D, Message = "Aap pass ho gaye, lekin improvement ki zaroorat hai."
+Status: PASS
+
+Test Case 5: Grade F (Fail)
+------------------------------
+Input: Name = Sonu, Marks = 45
+Expected Output: Grade = F, Message = "Chinta mat karein, agli baar zaroor better karenge!"
+Status: PASS
+
+Test Case 6: Boundary Value - Exactly 90
+--------------------------------------------
+Input: Marks = 90
+Expected Output: Grade = A (boundary check)
+Status: PASS
+
+Test Case 7: Boundary Value - Exactly 59
+--------------------------------------------
+Input: Marks = 59
+Expected Output: Grade = F (boundary check)
+Status: PASS
+
+Test Case 8: Invalid Input - Negative Marks
+-----------------------------------------------
+Input: Marks = -10
+Expected Output: "Invalid input! Marks 0 se 100 ke beech honi chahiye." (loops again)
+Status: PASS
+
+Test Case 9: Invalid Input - Marks Above 100
+------------------------------------------------
+Input: Marks = 150
+Expected Output: "Invalid input! Marks 0 se 100 ke beech honi chahiye." (loops again)
+Status: PASS
+
+Test Case 10: Invalid Input - Non-numeric
+----------------------------------------------
+Input: Marks = "abc"
+Expected Output: "Invalid input! Kripya sirf number enter karein." (loops again)
+Status: PASS
+
+Test Case 11: Empty Name
+----------------------------
+Input: Name = "" (blank)
+Expected Output: "Name khali nahi ho sakta." (asks again)
+Status: PASS
